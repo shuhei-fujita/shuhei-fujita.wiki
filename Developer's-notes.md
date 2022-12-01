@@ -1,4 +1,4 @@
-Welcome to the shuhei-fujita wiki!
+`Welcome to the shuhei-fujita wiki!`
 
 Developer's notes About...
 - TypeScript
