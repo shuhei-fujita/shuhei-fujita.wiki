@@ -1,6 +1,6 @@
-`Welcome to the shuhei-fujita wiki!`
+## Welcome to the shuhei-fujita wiki!
 
-Developer's notes About...
+## This is Developer's notes about...
 - TypeScript
 - Reactjs
 - AWS
