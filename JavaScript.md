@@ -1,4 +1,6 @@
-## Nodejs
+## Node.js
+
+## webpack
 
 ## Deno
 ### 恐竜絵文字が出るバージョン（latest versionだと恐竜絵文字がでない）
@@ -14,5 +16,3 @@ Welcome to Deno 🦕
 ```
 
 ## Vite
-
-## webpack
