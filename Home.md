@@ -1,11 +1,11 @@
 ## This is Developer's notes about...
 - JavaScript
-  - Nodejs
+  - Node.js
+  - webpack
   - Deno
   - Vite
-  - webpack
 - TypeScript
-- Reactjs
+- React.js
 - AWS
 - Linux
   - Shell
