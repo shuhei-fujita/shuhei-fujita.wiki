@@ -1,15 +1,14 @@
-## JavaScript
-
-### 特徴
+## 特徴
 - Runtime言語
 - Single Threadで実行
 
-## Node.js
+### Node.js
 
-## webpack
-
-## Deno
-### 恐竜絵文字が出るバージョン（latest versionだと恐竜絵文字がでない）
+### Others
+- webpack
+- Vite
+-  Deno.  
+恐竜絵文字が出るバージョン（latest versionだと恐竜絵文字がでない）
 
 ```
 # 過去のバージョンだと恐竜絵文字が出る
@@ -20,5 +19,3 @@ Welcome to Deno!
 $ deno run https://deno.land/std/examples/welcome.ts
 Welcome to Deno 🦕
 ```
-
-## Vite
