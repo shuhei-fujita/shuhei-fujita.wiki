@@ -1,3 +1,9 @@
+## JavaScript
+
+### 特徴
+- Runtime言語
+- Single Threadで実行
+
 ## Node.js
 
 ## webpack
